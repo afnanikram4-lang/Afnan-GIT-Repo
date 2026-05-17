@@ -1,0 +1,8 @@
+{
+  "name": "Student Portal",
+  "description": "A simple student portal with registration, login, and data fetching capabilities using vanilla HTML, CSS, and JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
